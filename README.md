@@ -1,154 +1,273 @@
-# Mayur Samak — Profile Portfolio
+👨‍💻 Mayur Samak — Profile Portfolio
+Developer. Cyber security explorer. Creator.
+[!Live Site](https://mayursamak.github.io/Profile-Portfolio/)
+[!GitHub Pages](https://github.com/MayurSamak/Profile-Portfolio)
+[!HTML5](#-tech-stack)
+[!CSS3](#-tech-stack)
+[!JavaScript](#-tech-stack)
+Profile Portfolio is the production personal website of Mayur Samak — CSE (Cyber Security) student, full-stack developer, AI & automation builder, and Hindi content creator. It presents shipped products, live applications, and creator series in one fast, accessible, single-file website. No placeholders. No invented statistics. Every project shown is real work, in production or in active development.
+This guide covers the two sides of the portfolio — the live website visitors use, and the repository that powers it — explained one after another:
+Part
+What it is
+Who it's for
+🌐 Live website
+The public portfolio at mayursamak.github.io/Profile-Portfolio, hosted free on GitHub Pages. Nothing to install.
+Recruiters, collaborators, clients, and anyone evaluating Mayur's work.
+🛠️ This repository
+A single self-contained index.html — markup, styles, themes, icons, and scripts in one file — plus this README.
+Developers who want to inspect, run, customize, or learn from the implementation.
+The one-line rule: the website proves the work. The repository proves the engineering. One link shows twelve real builds; one file shows how cleanly they are presented — four themes, neat icons, a wide cinematic reel, and zero framework overhead.
 
-### Developer. Cyber security explorer. Creator.
+🗺️ How it works — the architecture in 30 seconds
+┌──────────────────────────────┐        ┌──────────────────────────────┐        ┌──────────────────────┐
+│  👨‍💻 MAYUR (author)           │        │  🛠️ GITHUB REPOSITORY        │        │  🌐 VISITOR          │
+│                              │  push  │                              │  HTTPS │                      │
+│  Edits index.html            │ ─────► │  MayurSamak/Profile-Portfolio│ ─────► │  Any browser,        │
+│  Commits to main             │        │  GitHub Pages builds & hosts │        │  phone or desktop    │
+│  Updates projects & themes   │        │  Static files, global CDN    │        │  No install, no login│
+└──────────────────────────────┘        └──────────────────────────────┘        └──────────────────────┘
+Three parts, three responsibilities:
+The author maintains one file. Adding a project, changing a theme, or updating the reel is a single edit and a single commit — there is no build pipeline to break.
+GitHub Pages hosts the static site directly from the main branch. Every commit redeploys automatically, typically within one to two minutes.
+The visitor receives a fast, responsive page: hero, wide showreel, featured build, filterable project grid, skills, GitHub section, current production, and contact — readable on a phone portrait or a desktop monitor with no horizontal overflow.
+Single-file by design. Markup, CSS custom properties, inline SVG icons, and vanilla JavaScript live together in index.html. The result loads quickly, deploys anywhere static files are accepted, and remains easy to audit end to end.
 
-A production-grade personal portfolio for **Mayur Samak**, CSE (Cyber Security) student, full-stack developer, AI & automation builder, and Hindi content creator — built to show real shipped work, not placeholders.
+🌐 SECTION 1 — The Live Website
+What you get
+A complete production portfolio at https://mayursamak.github.io/Profile-Portfolio/ — editorial typography, generous whitespace, hairline rules, one restrained burnt-orange accent, and motion kept subtle and purposeful. The design standard is deliberate: premium and human-made, with no rainbow gradients, glow effects, glassmorphism, or emoji iconography.
+Visit it (10 seconds, no install)
+Open mayursamak.github.io/Profile-Portfolio.
+Switch themes from the picker in the navigation — Editorial Light, Charcoal Dark, Warm Sand, or Deep Teal.
+Filter the project grid by lane, open live builds, or follow the GitHub links.
+Share the link anywhere — it works for every visitor, on phone or desktop.
+What every visitor can do
+Feature
+What it does
+Why it matters
+🎬 Wide showreel
+A big, wide 16:9 reel panel with the full frame visible — muted, looping, with poster fallback and play/pause control
+Real character motion is shown, not described. The subject is never cropped
+🎨 4 production themes
+Editorial Light, Charcoal Dark, Warm Sand, and Deep Teal from one CSS variable system
+One portfolio, four professional moods — contrast stays correct in every theme
+🔁 Two-section alternation
+Two light sections, two dark sections, repeating down the page with smooth fades between blocks
+The page never feels all-white or all-dark; rhythm guides the scroll
+🧭 Neat SVG icons
+Inline vector icons across navigation, disciplines, every project card, skills, filters, GitHub, contact, and footer
+Crisp at every size, consistent in style, no emoji substitutes
+⭐ Featured build
+Wi-Fi Check & Fix with its Auto-Fix Agent, presented with live and repository links
+The strongest product leads; evidence before claims
+🗂️ Filterable project grid
+Twelve builds filterable by lane — AI, web, video & creator, tools
+A recruiter and a creator client each find their lane in seconds
+🧰 Skills, honestly grouped
+Development, cyber security, AI & automation, and creator production — no percentage bars
+Skills are tied to shipped projects, not self-scored numbers
+🐙 GitHub section
+Real avatar, verified bio, profile and repository links
+Identity is verifiable in one click
+🔴 Right now
+What is currently in production this week
+The portfolio is a living record, not a static snapshot
+📱 Fully responsive
+Desktop, tablet, and phone portrait layouts with no overflow
+Most first visits happen on a phone; the layout respects that
+What Section 1 honestly does not do
+❌ No contact form or backend. Contact runs through GitHub, where identity is already verified — no form spam, no server to maintain.
+❌ No tracking or analytics scripts. The page does not profile its visitors.
+❌ Theme choice is session-only. The static page applies your theme immediately and defaults from your system light/dark preference on the next visit; it stores nothing in your browser.
+✅ Instead, everything a visitor needs is one tap away: live builds, repositories, and the GitHub profile.
+Want to run or modify the site yourself? That's Section 2.
 
-**Live site:** https://mayursamak.github.io/Profile-Portfolio/  
-**Repository:** https://github.com/MayurSamak/Profile-Portfolio  
-**GitHub profile:** https://github.com/MayurSamak
-
----
-
-## Why this portfolio exists
-
-Most student portfolios list skills. This one shows products:
-
-- A Wi-Fi diagnostic platform with its own local auto-fix agent
-- AI assistants and platforms — Jarvis, NexaMind, LARA
-- A weekly Hindi horror / history / movie YouTube series
-- A Hinglish group-roast podcast with 3D animated hosts
-- Cinematic lyric videos with real character motion
-- A TV launcher, car showcase websites, clipping tools, and a guest-house booking site
-
-Twelve builds, one standard: **make it real, make it work, ship it.**
-
----
-
-## Features
-
-### Design
-- **Production editorial theme** — clean typography, generous whitespace, hairline rules, one restrained accent colour. No AI-looking rainbow gradients, glow blobs, or glassmorphism.
-- **4 switchable themes** from the nav picker:
-  - Editorial Light
-  - Charcoal Dark
-  - Warm Sand
-  - Deep Teal
-- **Two-section theme alternation** — two light sections, two dark sections, repeating down the page with smooth fades between blocks, so the page never feels all-white or all-dark.
-- **Neat SVG icons everywhere** — nav, disciplines, every project card, skills, filters, GitHub, contact, and footer. No emoji icons.
-
-### Showreel
-- **Big, wide 16:9 reel panel**, full frame visible, subject never cropped.
-- Muted looping background video with poster fallback and play/pause control.
-- Pauses off-screen and respects reduced-motion settings.
-
-### Motion
-- Subtle fade/slide reveal on scroll — tasteful, never gimmicky.
-- Smooth scrolling, scroll-progress indicator, active-section nav highlighting.
-- Fully responsive: desktop, tablet, and phone portrait with no overflow.
-
-### Content
-- Hero with real GitHub avatar, verified bio, and live links.
-- Filterable project grid — filter by lane (AI, web, video & creator, tools).
-- Skills grouped by discipline, no fake percentage bars.
-- GitHub section with profile and repository links.
-- "Right now" section: what is currently in production.
-- Contact call-to-action via GitHub.
-
----
-
-## Projects shown
-
-| # | Project | What it is |
-|---|---|---|
-| 1 | **Wi-Fi Check & Fix + Auto-Fix Agent** | Web dashboard + local PC agent: speed/DNS/stability diagnostics, fix plan, DNS repair, router restart, security checks. Live app + [WIFI-Fix repo](https://github.com/MayurSamak/WIFI-Fix) |
-| 2 | **J.A.R.V.I.S. by MS** | Voice AI assistant PWA — wake word, generators (image/video/slides/app/website), browser, translator, Python companion daemon |
-| 3 | **NexaMind** | Free AI platform — chat, code, image, video, and slides in one place |
-| 4 | **LARA AI Platform** | Voice-first creator AI prototype |
-| 5 | **Hindi Horror / History / Movie Series** | Weekly Hindi narrated YouTube episodes with Shorts teasers |
-| 6 | **Weekly Hinglish Group Podcast** | Group-roast podcast, fresh guest trio every episode |
-| 7 | **3D Animated Podcasters** | 3D hosts with lip-sync, emotion, and viral highlight cuts in 16:9 + 9:16 |
-| 8 | **MS-TV-Launcher** | Android TV launcher with cinematic 4K wallpapers |
-| 9 | **Classic × Latest Car Website** | Lamborghini Miura × Huracán showcase site |
-| 10 | **GTA Clipping Pipeline** | Own-footage clipping automation with captions |
-| 11 | **Lyric Videos** | Cinematic split-screen lyric videos, real character motion, weather scene by scene |
-| 12 | **OM Guest House, Sirsi** | Rooms, amenities, gallery, and booking website |
-
----
-
-## Tech stack
-
-- **HTML5 · CSS3 · JavaScript** — single-file static site, no build step
-- **SVG icons** — inline, crisp at every size
-- **CSS custom properties** — 4 themes + section alternation from one variable system
-- **GitHub Pages** — free hosting, deploys on every commit to `main`
-- Responsive layout, reduced-motion support, semantic sections
-
-No frameworks, no trackers, no invented stats. Fast to load, easy to maintain.
-
----
-
-## Run locally
-
-```bash
+🛠️ SECTION 2 — This Repository
+What you get
+Profile-Portfolio/
+├── index.html    ← the entire website: markup, themes, icons, reel, scripts
+└── README.md     ← this guide
+Run it locally (1 minute)
 git clone https://github.com/MayurSamak/Profile-Portfolio.git
 cd Profile-Portfolio
-```
-
-Then either:
-
-- Double-click `index.html`, or
-- Serve it properly:
-
-```bash
+Then either double-click index.html, or serve it properly:
 python -m http.server 8080
 # open http://localhost:8080
-```
+No dependencies. No build step. No environment variables.
+Deploy it (GitHub Pages, 2 minutes)
+Push index.html to the main branch.
+Repository → Settings → Pages.
+Source: Deploy from a branch → Branch: main / / (root) → Save.
+Wait one to two minutes.
+Live at https://mayursamak.github.io/Profile-Portfolio/.
+Every future commit to main redeploys automatically. Add the live URL under the repository's About → Website so visitors see a clickable link on the repo page.
+🎛️ Every section, explained
+Section
+Purpose — what it actually shows
+Hero
+Name, role line, verified bio, and primary links — identity and positioning in the first screen
+Showreel
+Wide 16:9 cinematic reel with caption and play/pause; pauses off-screen and respects reduced-motion settings
+01 — What I build
+Three disciplines — smart tools & web apps, cyber security hands-on, creator & storyteller
+02 — Featured build
+Wi-Fi Check & Fix + Auto-Fix Agent with live app and WIFI-Fix repository links
+03 — Projects & series
+Twelve numbered project cards with icons, lane filters, and live/repository links where available
+04 — Skills
+The toolkit grouped by discipline, drawn from what the projects are actually built with
+05 — GitHub
+Profile card and repository links; snapshot verified from GitHub
+06 — Right now
+Current production: weekly Hindi series, group podcast, Wi-Fi Fix hardening, next repositories
+Contact / footer
+GitHub call-to-action and closing links
+🗂️ Projects shown
+#
+Project
+What it is
+1
+Wi-Fi Check & Fix + Auto-Fix Agent
+Web dashboard + local PC agent: speed/DNS/stability diagnostics, fix plan, DNS repair, router restart, security checks. Live app · Repository
+2
+J.A.R.V.I.S. by MS
+Voice AI assistant PWA — wake word, image/video/slides/app/website generators, browser, translator, Python companion daemon. Live
+3
+NexaMind
+Free AI platform — chat, code, image, video, and slides in one place
+4
+LARA AI Platform
+Voice-first creator AI prototype
+5
+Hindi Horror / History / Movie Series
+Weekly Hindi narrated YouTube episodes with Shorts teasers
+6
+Weekly Hinglish Group Podcast
+Group-roast podcast with a fresh guest trio every episode
+7
+3D Animated Podcasters
+3D hosts with lip-sync, emotion, and viral highlight cuts in 16:9 + 9:16
+8
+MS-TV-Launcher
+Android TV launcher with cinematic 4K wallpapers
+9
+Classic × Latest Car Website
+Lamborghini Miura × Huracán showcase website
+10
+GTA Clipping Pipeline
+Own-footage clipping automation with captions
+11
+Lyric Videos
+Cinematic split-screen lyric videos — real character motion, weather scene by scene
+12
+OM Guest House, Sirsi
+Rooms, amenities, gallery, and booking website
+🧰 Tech stack
+Layer
+Technology
+Notes
+Structure
+HTML5
+Semantic sections, numbered editorial layout
+Styling
+CSS3 custom properties
+Four themes + two-section alternation from one variable system
+Behaviour
+Vanilla JavaScript
+Theme picker, project filters, reel control, scroll reveal, active-section highlighting
+Icons
+Inline SVG
+One consistent icon set, crisp at every size
+Media
+Muted looping video
+Poster fallback, playsinline, reduced-motion support
+Hosting
+GitHub Pages
+Free static hosting, automatic deploy on commit
+No frameworks. No trackers. No invented statistics. Fast to load, straightforward to maintain, and portable to any static host.
+🔄 Updating the portfolio
+Edit index.html — project cards, themes, reel, or bio.
+Commit and push to main.
+GitHub Pages redeploys automatically within one to two minutes.
+Hard-refresh the live site to confirm the change; check phone portrait as well as desktop.
+Customize in one place each: project cards carry their own title, description, lane, icon, and links; theme colours live in the CSS variables; the accent colour is a single variable; the reel is one video element with its poster.
 
----
+🛡️ Security & privacy — the full promise
+Static by architecture. There is no server, database, login, or form — therefore no credential store and no visitor data to leak.
+No tracking. No analytics, advertising, or fingerprinting scripts are loaded.
+No stored preferences. Theme selection applies for the session only; nothing is written to browser storage.
+Verified identity links. GitHub profile and repository links point to the author's real accounts; live-build links point to the author's own deployments.
+Honest content standard. Project descriptions state what each build does; skills are grouped without fabricated percentages; the GitHub snapshot is dated where shown.
+Safe to share. The live link exposes only what the page displays. Sharing it cannot expose the author's PC, network, or accounts.
+🧯 Troubleshooting — when something doesn't work
+Symptom
+Likely cause
+Fix
+Live site shows 404
+GitHub Pages not enabled, or first build still running
+Settings → Pages → branch main / root → Save; wait one to two minutes and refresh
+Old version still showing
+Browser cache after a new commit
+Hard-refresh (Ctrl+Shift+R); confirm the commit is on main
+Reel does not autoplay
+Browser autoplay policy or reduced-motion setting
+Tap the play control; the poster frame is shown until playback starts
+Theme reset after reload
+By design — static page stores no preference
+Re-select the theme from the nav picker; default follows your system light/dark setting
+Layout broken on phone
+Very old cached stylesheet inside the single file
+Hard-refresh; the current build is verified with zero mobile overflow
+Project filter shows nothing
+Lane with no matching cards selected after an edit
+Choose All, or check the card's lane value in index.html
+GitHub Pages deploy delayed
+Pages build queue
+Check the repository Actions / Pages status; typical deploy is one to two minutes
+❓ FAQ
+Is this a repository or a project?
+Both, in the standard GitHub sense: the repository is MayurSamak/Profile-Portfolio, the project is the portfolio website inside it, and GitHub Pages is the free hosting that makes it live.
+Why a single HTML file instead of a framework?
+The portfolio's job is presentation, not application state. One file loads fast, deploys anywhere, has no dependency surface, and can be audited completely. Frameworks earn their place in the products this page showcases.
+Can I use this structure for my own portfolio?
+The code structure may be referenced for learning. Content, branding, project descriptions, and media belong to Mayur Samak — replace all of them with your own work.
+How are the four themes implemented?
+CSS custom properties. Each theme redefines the same variables — background, surface, text, accent, borders — and the two-section light/dark alternation derives from those variables, so contrast stays correct in every theme.
+Does the site collect visitor data?
+No. It is static files with no analytics, no forms, and no browser storage.
+How often is it updated?
+As work ships. The Right now section reflects current production, and new repositories are added to the grid as they land on GitHub.
+🚀 Roadmap
+More repositories in public — Jarvis, MS-TV-Launcher, and the clipping tools are headed to GitHub next, each joining the project grid with live and repository links.
+Wi-Fi Fix, production level — continued hardening of the dashboard and agent pair, reflected in the featured-build section.
+Creator series cadence — weekly Hindi horror/history/movie episodes and the Hinglish group podcast, with highlight cuts in 16:9 and 9:16.
+Portfolio refinements — additional case-study detail per project as builds mature, keeping the single-file architecture.
+✅ Production checklist
+Owner:
+Live site opens on phone + desktop; reel plays wide with full frame visible
+All four themes checked — contrast correct, icons visible in each
+Project filters tested; every live/repository link opens the right destination
+About → Website set to the live URL on this repository
+README renders correctly on GitHub — headings, tables, and badges intact
+Sharing publicly:
+Share the live link: https://mayursamak.github.io/Profile-Portfolio/
+Point collaborators to the featured build and the GitHub profile for verification
 
-## Deploy on GitHub Pages
-
-1. Push `index.html` to the `main` branch of this repository.
-2. Repository → **Settings → Pages**.
-3. Source: **Deploy from a branch** → Branch: **`main`** / **`/ (root)`** → **Save**.
-4. Wait 1–2 minutes.
-5. Live at: **https://mayursamak.github.io/Profile-Portfolio/**
-
-Every future commit to `main` redeploys automatically.
-
-> Tip: add the live URL under the repo's **About → Website** so visitors see a clickable link on the repo page.
-
----
-
-## Customize
-
-- **Projects:** edit the project cards in `index.html` — title, description, lane filter, live/repo links, icon.
-- **Themes:** change the CSS variables for Editorial Light, Charcoal Dark, Warm Sand, and Deep Teal in one place; section alternation follows automatically.
-- **Reel:** replace the hero video file/poster; keep it muted, looping, `playsinline`, and wide 16:9 for the neat fit.
-- **Bio/links:** update the hero, GitHub section, and contact CTA with your latest profile details.
-- **Accent colour:** one variable controls the burnt-orange accent across themes.
-
----
-
-## Author
-
-**Mayur Samak** — [@MayurSamak](https://github.com/MayurSamak)
-
-> CSE Cyber Security Student | Full-Stack Developer | Cybersecurity Explorer | AI & Automation Builder | Creator of Smart Tools & Modern Web Apps
-
-- GitHub: https://github.com/MayurSamak
-- Portfolio: https://mayursamak.github.io/Profile-Portfolio/
-- Wi-Fi Fix repo: https://github.com/MayurSamak/WIFI-Fix
-- Wi-Fi Fix live app: https://wifi-fix-dns.netlify.app
-- Jarvis live: https://jarvisbyms.netlify.app
-
----
-
-## License
-
+👨‍💻 Author
+Mayur Samak — @MayurSamak
+CSE Cyber Security Student | Full-Stack Developer | Cybersecurity Explorer | AI & Automation Builder | Creator of Smart Tools & Modern Web Apps
+Link
+Address
+Portfolio
+https://mayursamak.github.io/Profile-Portfolio/
+GitHub profile
+https://github.com/MayurSamak
+Wi-Fi Fix repository
+https://github.com/MayurSamak/WIFI-Fix
+Wi-Fi Fix live app
+https://wifi-fix-dns.netlify.app
+Jarvis live
+https://jarvisbyms.netlify.app
+📄 License
 Personal portfolio — code structure may be referenced for learning; content, branding, and media belong to Mayur Samak.
 
----
-
-*Built in public. Shipped, not promised.*
+Profile Portfolio — real builds, presented properly. Built in public, shipped, not promised. 👨‍💻
