@@ -19,6 +19,10 @@ content creator. One fast, single-file website presenting **13 real builds**:
 shipped apps, live web tools and creator series. No placeholders, no invented
 statistics, no fake numbers.
 
+![Solar-system welcome start page](docs/01-start-solar-system.jpg)
+
+*Start page — fullscreen black universe, horizontal solar system, ENTER PORTFOLIO.*
+
 ---
 
 ## Contents
@@ -274,15 +278,26 @@ gracefully offline.)
 
 ## Screenshots
 
-Screenshots of the solar-system welcome and featured sections live in the
-site itself — open the live link and press **ENTER PORTFOLIO**. To add
-static screenshots to this README, drop images into a `docs/` folder and
-reference them here, for example:
+![Solar-system welcome start page](docs/01-start-solar-system.jpg)
 
-```markdown
-![Solar-system welcome](docs/welcome.jpg)
-![TV Launcher featured](docs/tv-launcher.jpg)
-```
+**Start page** — fullscreen black universe with stars and rocks, horizontal
+solar system Sun to Neptune, project landmarks, ENTER PORTFOLIO + Skip intro.
+
+![Hero section](docs/02-hero.jpg)
+
+**Hero** — white section, Mayur Samak intro, stats and reel entry.
+
+![TV Launcher featured](docs/03-tv-launcher-featured.jpg)
+
+**TV Launcher featured** — latest home screen in TV frame, GitHub + Download APK.
+
+![Wi-Fi Check and Fix featured](docs/04-wifi-featured.jpg)
+
+**Wi-Fi Check & Fix featured** — speed gauge, Diagnose to Auto-Fix, live site + GitHub.
+
+![Projects section](docs/05-projects.jpg)
+
+**Projects** — 13 real builds in Selected Work.
 
 ---
 
