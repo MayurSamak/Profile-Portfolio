@@ -945,8 +945,8 @@ html:not(.intro-lock) body{overflow:visible}
    No global website theme: each section carries its own colour theme and
    the page changes colour section to section as you scroll.
    Hero White → What I build Sage Green → Featured Sunset Plum →
-   Projects Rose Pink → Skills Warm Sand → GitHub Forest →
-   Right now Peach → Contact Charcoal. No blue section anywhere. */
+   Projects Dark Plum → Toolkit Dark Gold → GitHub Forest →
+   Right now Dark Rust → Contact Charcoal. No blue section anywhere. */
 .band.sec-white{--bg:#fbfaf7;--surface:#ffffff;--surface2:#f1ede3;--ink:#171512;
   --muted:#5d584e;--faint:#847d6e;--line:#e4ded0;--line-strong:#c9c0aa;
   --accent:#bc3f0a;--accent-ink:#ffffff}
@@ -956,18 +956,18 @@ html:not(.intro-lock) body{overflow:visible}
 .band.sec-sunset-dark{--bg:#2b1020;--surface:#3e1830;--surface2:#54223f;--ink:#ffece2;
   --muted:#e6bcae;--faint:#c79c94;--line:#65304c;--line-strong:#8a4668;
   --accent:#ff8a5c;--accent-ink:#2a0f04}
-.band.sec-rose{--bg:#fbe4ec;--surface:#fff4f8;--surface2:#f6cddc;--ink:#381222;
-  --muted:#7a4358;--faint:#9c657a;--line:#efb9cb;--line-strong:#dd8fab;
-  --accent:#b81d5a;--accent-ink:#ffffff}
-.band.sec-sand{--bg:#f4e7cd;--surface:#fffaf0;--surface2:#ecd9b4;--ink:#2b2115;
-  --muted:#6d5a44;--faint:#8a7355;--line:#dec49c;--line-strong:#c2a273;
-  --accent:#a84e08;--accent-ink:#ffffff}
+.band.sec-work-dark{--bg:#170a18;--surface:#261128;--surface2:#351838;--ink:#fff0f7;
+  --muted:#e3bfd2;--faint:#bd8fa8;--line:#4a2148;--line-strong:#6e3468;
+  --accent:#ff4f9a;--accent-ink:#2a0718}
+.band.sec-toolkit-dark{--bg:#1d1807;--surface:#2c240d;--surface2:#3d3212;--ink:#fff6dc;
+  --muted:#e2d3a3;--faint:#bda96f;--line:#54461a;--line-strong:#77652a;
+  --accent:#ffc94d;--accent-ink:#2a1d02}
 .band.sec-forest-dark{--bg:#071f14;--surface:#0f3222;--surface2:#17452f;--ink:#e6f4e6;
   --muted:#aacdb1;--faint:#8db596;--line:#21573a;--line-strong:#337550;
   --accent:#5ee08a;--accent-ink:#05240f}
-.band.sec-peach{--bg:#ffe1cd;--surface:#fff2e7;--surface2:#ffd1b2;--ink:#3a160e;
-  --muted:#7a4636;--faint:#9c6a54;--line:#f0b795;--line-strong:#dd8a61;
-  --accent:#c93a12;--accent-ink:#ffffff}
+.band.sec-now-dark{--bg:#2a1008;--surface:#3d1a0e;--surface2:#522512;--ink:#ffeee2;
+  --muted:#eec3ab;--faint:#c79577;--line:#63331c;--line-strong:#8a4c2a;
+  --accent:#ff8a50;--accent-ink:#2c1002}
 .band.sec-charcoal-dark{--bg:#141210;--surface:#211c16;--surface2:#2d261d;--ink:#f7f2e9;
   --muted:#c4bba9;--faint:#9c927f;--line:#38312a;--line-strong:#544a3c;
   --accent:#ff8a50;--accent-ink:#241003}
@@ -1273,6 +1273,58 @@ footer{padding-top:44px}
 }
 @media (prefers-reduced-motion:reduce){
   .nebula,.stars,.shoot,.fg-rock,.comet,.corona,.body,.body .orb,.belt-rock,.earth-moon{animation:none}
+}
+
+/* ================= DARK WORK / TOOLKIT / NOW + LUSION SCROLL =================
+   Selected work is dark plum so each project's overlay colour glows;
+   toolkit dark gold, currently-in-production dark rust. Objects rise,
+   tilt and straighten tied to scroll position (JS scrub below). */
+.sec-work-dark .card{position:relative;overflow:hidden;isolation:isolate;
+  background:linear-gradient(165deg,color-mix(in srgb,var(--p-accent) 17%,#261128),#1d0c21 58%);
+  border-color:color-mix(in srgb,var(--p-accent) 38%,#4a2148);
+  box-shadow:0 30px 60px -34px rgba(0,0,0,.85)}
+.sec-work-dark .card::before{content:"";position:absolute;inset:0 0 auto;height:4px;z-index:2;
+  background:linear-gradient(90deg,var(--p-accent),color-mix(in srgb,var(--p-accent) 25%,transparent))}
+.sec-work-dark .card::after{content:"";position:absolute;z-index:-1;width:280px;height:280px;
+  right:-110px;top:-130px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,color-mix(in srgb,var(--p-accent) 42%,transparent),transparent 68%)}
+.sec-work-dark .card:hover{border-color:var(--p-accent);
+  box-shadow:0 42px 80px -34px color-mix(in srgb,var(--p-accent) 75%,transparent)}
+.sec-work-dark .card .icon-chip{color:#1c0a18;background:var(--p-accent);
+  border-color:var(--p-accent);box-shadow:0 14px 30px -12px color-mix(in srgb,var(--p-accent) 85%,transparent)}
+.sec-work-dark .card-meta .num{color:var(--p-accent);font-weight:700}
+.sec-work-dark .card .proj-eyebrow{color:color-mix(in srgb,var(--p-accent) 72%,#fff)}
+.sec-work-dark .card .kw{color:#fff;
+  background-image:linear-gradient(90deg,color-mix(in srgb,var(--p-accent) 68%,transparent),color-mix(in srgb,var(--p-accent) 68%,transparent))}
+.sec-work-dark .card .tags li{color:color-mix(in srgb,var(--p-accent) 58%,#fff);
+  border-color:color-mix(in srgb,var(--p-accent) 45%,transparent);
+  background:color-mix(in srgb,var(--p-accent) 13%,transparent)}
+.sec-work-dark .card-links{border-top-color:color-mix(in srgb,var(--p-accent) 32%,transparent)}
+.sec-work-dark .card-links a{color:#fff}
+.sec-work-dark .card-links a .icon{color:var(--p-accent)}
+.sec-work-dark .card-links a:hover{color:var(--p-accent)}
+.sec-work-dark .status-note{color:color-mix(in srgb,var(--p-accent) 62%,#fff)}
+.sec-work-dark .status-note i{background:var(--p-accent);box-shadow:0 0 10px 2px color-mix(in srgb,var(--p-accent) 70%,transparent)}
+.sec-work-dark .filters button{background:rgba(255,240,247,.06);border-color:#5c2a58;color:#e3bfd2}
+.sec-work-dark .filters button:hover{color:#fff;border-color:#ff4f9a}
+.sec-work-dark .filters button[aria-pressed="true"]{background:#ff4f9a;color:#2a0718;border-color:#ff4f9a;
+  box-shadow:0 16px 36px -14px rgba(255,79,154,.8)}
+.sec-toolkit-dark .skill{background:linear-gradient(160deg,#382c10,#241c09 58%);
+  border-color:#5c4a1e;box-shadow:0 30px 60px -34px rgba(0,0,0,.85)}
+.sec-toolkit-dark .skill:hover{border-color:#ffc94d}
+.sec-toolkit-dark .chips li{background:rgba(255,201,77,.1);border-color:rgba(255,201,77,.38);color:#ffe9b0}
+.sec-now-dark .now article{background:linear-gradient(160deg,#4a2010,#301407 58%);
+  border-color:#6e3a20;box-shadow:0 30px 60px -34px rgba(0,0,0,.85)}
+.sec-now-dark .now article:hover{border-color:#ff8a50}
+/* Lusion-style object entrances: perspective stage + scrubbed rise/tilt */
+.grid,.skills,.now,.builds{perspective:1300px}
+.lusion{transform-origin:50% 100%;will-change:transform,opacity;backface-visibility:hidden}
+.js .reveal.pre{opacity:0;transform:translateY(84px) rotateX(13deg) rotate(-2deg) scale(.93)}
+.js .reveal.pre.in{opacity:1;transform:none;
+  transition:opacity .8s ease var(--d,0s),transform 1.15s cubic-bezier(.16,1,.3,1) var(--d,0s),border-color .25s,background .45s ease,box-shadow .35s ease}
+@media (prefers-reduced-motion:reduce){
+  .js .reveal.pre{opacity:1;transform:none}
+  .lusion{will-change:auto}
 }
 </style>
 </head>
@@ -1615,8 +1667,8 @@ footer{padding-top:44px}
     </div>
 
   </div>
-  <div class="fade" style="background:linear-gradient(to bottom,#2b1020,#fbe4ec)" aria-hidden="true"></div>
-  <div class="band sec-rose">
+  <div class="fade" style="background:linear-gradient(to bottom,#2b1020,#170a18)" aria-hidden="true"></div>
+  <div class="band sec-work-dark">
     <section id="projects"><div class="wrap">
       <div class="sec-head reveal">
         <p class="sec-label"><b>03</b> — Projects &amp; series</p>
@@ -1635,9 +1687,9 @@ footer{padding-top:44px}
     </div></section>
   </div>
 
-  <div class="fade" style="background:linear-gradient(to bottom,#fbe4ec,#f4e7cd)" aria-hidden="true"></div>
+  <div class="fade" style="background:linear-gradient(to bottom,#170a18,#1d1807)" aria-hidden="true"></div>
 
-  <div class="band sec-sand">
+  <div class="band sec-toolkit-dark">
     <section id="skills" style="padding-top:28px"><div class="wrap">
       <div class="sec-head reveal">
         <p class="sec-label"><b>04</b> — Skills</p>
@@ -1675,7 +1727,7 @@ footer{padding-top:44px}
     </div></section>
 
   </div>
-  <div class="fade" style="background:linear-gradient(to bottom,#f4e7cd,#071f14)" aria-hidden="true"></div>
+  <div class="fade" style="background:linear-gradient(to bottom,#1d1807,#071f14)" aria-hidden="true"></div>
   <div class="band sec-forest-dark">
     <section id="github"><div class="wrap">
       <div class="sec-head reveal">
@@ -1730,9 +1782,9 @@ footer{padding-top:44px}
     </div></section>
   </div>
 
-  <div class="fade" style="background:linear-gradient(to bottom,#071f14,#ffe1cd)" aria-hidden="true"></div>
+  <div class="fade" style="background:linear-gradient(to bottom,#071f14,#2a1008)" aria-hidden="true"></div>
 
-  <div class="band sec-peach">
+  <div class="band sec-now-dark">
     <section id="now" style="padding-top:28px"><div class="wrap">
       <div class="sec-head reveal">
         <p class="sec-label"><b>06</b> — Right now</p>
@@ -1761,7 +1813,7 @@ footer{padding-top:44px}
     </div></section>
 
   </div>
-  <div class="fade" style="background:linear-gradient(to bottom,#ffe1cd,#141210)" aria-hidden="true"></div>
+  <div class="fade" style="background:linear-gradient(to bottom,#2a1008,#141210)" aria-hidden="true"></div>
   <div class="band sec-charcoal-dark">
     <div class="wrap">
       <div class="contact reveal" id="contact">
@@ -1933,6 +1985,53 @@ if (!reduced && 'IntersectionObserver' in window) {
 } else {
   revealEls.forEach(function(el){ el.classList.add('in'); });
 }
+
+
+/* Lusion-style scroll entrances: objects in Selected work / Toolkit /
+   Currently in production rise from below, tilted in 3D, and straighten
+   as you scroll — scrubbed to scroll position, staggered per column. */
+(function(){
+  if (reduced) return;
+  var groups = document.querySelectorAll('#projects .grid, #skills .skills, #now .now');
+  var items = [];
+  groups.forEach(function(group){
+    Array.prototype.forEach.call(group.children, function(el, i){
+      el.classList.add('lusion');
+      items.push({el: el, col: i % 3, dir: (i % 2 === 0 ? -1 : 1), done: false});
+    });
+  });
+  if (!items.length) return;
+  var ticking = false;
+  function clamp01(v){ return v < 0 ? 0 : (v > 1 ? 1 : v); }
+  function update(){
+    ticking = false;
+    var vh = window.innerHeight;
+    items.forEach(function(it){
+      var el = it.el;
+      if (el.hidden) { el.style.transform = ''; el.style.opacity = ''; it.done = false; return; }
+      var r = el.getBoundingClientRect();
+      var p = clamp01((vh - r.top) / (vh * 0.62));
+      p = clamp01(p * 1.18 - it.col * 0.09);           /* stagger by column */
+      if (p >= 1) {
+        if (!it.done) { el.style.transform = ''; el.style.opacity = ''; el.classList.remove('pre'); el.classList.add('in'); it.done = true; }
+        return;
+      }
+      it.done = false;
+      var e = 1 - Math.pow(1 - p, 3);                  /* ease-out cubic */
+      var y = (1 - e) * 130, rx = (1 - e) * 17, rz = (1 - e) * 3.2 * it.dir, sc = 0.9 + e * 0.1;
+      el.style.opacity = String(0.12 + e * 0.88);
+      el.style.transform = 'translateY(' + y.toFixed(1) + 'px) rotateX(' + rx.toFixed(2) +
+        'deg) rotate(' + rz.toFixed(2) + 'deg) scale(' + sc.toFixed(3) + ')';
+    });
+  }
+  function request(){ if (!ticking) { ticking = true; requestAnimationFrame(update); } }
+  window.addEventListener('scroll', request, {passive: true});
+  window.addEventListener('resize', request);
+  document.querySelectorAll('.filters button').forEach(function(b){
+    b.addEventListener('click', function(){ requestAnimationFrame(update); });
+  });
+  update();
+})();
 
 /* reel video: play/pause toggle, pause off-screen / hidden tab / reduced motion */
 var heroVideo = document.getElementById('heroVideo');

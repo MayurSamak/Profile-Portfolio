@@ -102,13 +102,22 @@ There is no single whole-website theme. Colour changes **from section to
 section** as you scroll — each section carries its own theme, joined by
 smooth gradient transitions:
 
-**White hero → Sage green → Plum → Rose pink → Warm sand → Forest →
+**White hero → Sage green → Plum featured → Dark plum Selected work →
+Dark gold Toolkit → Dark rust Currently in production → Forest →
 Peach → Charcoal**
 
 - White is the base look; blue was deliberately removed
 - Every section keeps readable text contrast on its own background
+- **Selected work is dark plum** so each project's overlay colour glows —
+  coloured top bar, corner glow, solid icon chip, brighter keyword
+  highlights, tags and links
+- **Toolkit is dark gold** and **Currently in production is dark rust**
 - Project accents use their own colours (for example TV Launcher
   pink-orange) inside their section
+- **Lusion-style scroll effects** — cards in Selected work, Toolkit and
+  Currently in production rise from below tilted in 3D and straighten as
+  you scroll, staggered by column and scrubbed to scroll position;
+  reduced-motion users get a static page
 
 ---
 
