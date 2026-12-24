@@ -29,6 +29,8 @@ statistics, no fake numbers.
 
 - [Highlights](#highlights)
 - [Solar-system welcome](#solar-system-welcome)
+- [Library teak frame hero](#library-teak-frame-hero)
+- [Hobbies](#hobbies)
 - [Section-to-section themes](#section-to-section-themes)
 - [Featured builds](#featured-builds)
 - [Animation & VFX](#animation--vfx)
@@ -58,11 +60,13 @@ statistics, no fake numbers.
   animation/VFX treatment
 - **13 real projects** — apps, AI platforms, websites, video series and
   production pipelines, each with what it is and how it works
+- **Library teak frame hero** — MAYUR SAMAK hanging in a realistic dark-teak frame on a library wall, hanging-pole gallery, live clock, full surrounding white interior light and creative brass/medal/ticket stats
+- **Hobbies sticker-box section** — Cricket, Volleyball, Cycling and Helping Parents with photos, icons and scroll animation
 - **Big, wide cinematic reel** and neat icon system throughout
 - **Single self-contained `index.html`** — no build step, no framework,
   free GitHub Pages hosting
 - **Accessible motion** — reduced-motion fallbacks, keyboard entry/skip,
-  sound off by default, no scroll-jacking
+  click sound on link options only, no autoplay, no scroll-jacking
 
 ---
 
@@ -96,17 +100,58 @@ any time from the footer.
 
 ---
 
+## Library teak frame hero
+
+After the solar-system welcome, the first section is a realistic library
+wall. **MAYUR SAMAK** hangs inside a thick dark-brown teak frame with
+photographic wood grain, brass fillet, picture wire on a brass nail and a
+deep cast shadow, against teak planks with old-book shelves at both sides.
+The showreel below sits in a matching wooden frame — big, wide and neat.
+
+- **Hanging pole gallery (before the frame)** — left side **What I am**
+  (Full-Stack Developer mini-frame + Cyber medal), centre **live clock**
+  running on each visitor's real local time with moving hands and a brass
+  digital plate, right side **What I have made** (TV Launcher and
+  Wi-Fi Check mini-frames)
+- **Full surrounding white interior light** — one continuous glowing
+  white strip around all four inner frame edges with an even white wash
+  inside and a soft halo around the frame; no spotlights
+- **Maker's seal** — MS monogram with rotating ring text and orbiting
+  shield/code/film/mic badges filling the frame's right space
+- **Creative stats, not simple numbers** — 13 builds as an engraved brass
+  plaque, 2 live apps as a burgundy-ribbon medal, 1 APK as a perforated
+  release ticket, Weekly series as a lined library issue card, all with
+  icons and count-up animation
+- Discipline pills, manifesto and project pills are centred within the
+  wall width on a teak plaque
+
+## Hobbies
+
+A warm-apricot sticker-box section before Contact with MAYUR's four exact
+hobbies as photo cards — washi tape, icon sticker badge, number pill,
+resting tilt and offset colour shadow, rising/tilting/straightening on
+scroll and lifting with photo zoom on hover:
+
+- **Playing Cricket** — ~20 age group boys on a Karnataka dirt ground
+- **Volleyball** — ~20 age group boys playing in Karnataka, India
+- **Cycling**
+- **Helping Parents with home works** — a ~21-year-old Indian young man
+  keeping objects at home, helping his parents, Karnataka-style home
+
+
+---
+
 ## Section-to-section themes
 
 There is no single whole-website theme. Colour changes **from section to
 section** as you scroll — each section carries its own theme, joined by
 smooth gradient transitions:
 
-**White hero → Sage green → Plum featured → Dark plum Selected work →
+**Library teak wall → Sage green → Plum featured → Dark plum Selected work →
 Dark gold Toolkit → Dark rust Currently in production → Forest →
 Peach → Charcoal**
 
-- White is the base look; blue was deliberately removed
+- Blue was deliberately removed from sections (natural planet colours only on the welcome)
 - Every section keeps readable text contrast on its own background
 - **Selected work is dark plum** so each project's overlay colour glows —
   coloured top bar, corner glow, solid icon chip, brighter keyword
@@ -166,8 +211,10 @@ Real, hand-built motion — CSS, canvas and vanilla JavaScript only:
   hover shine
 - **Screenshot crossfades** and status/dock pill micro-animations
 - **Particle footer** that gathers into "MS", then social icons
-- **Sound toggle off by default** — original ambient pad and quiet hover
-  ticks only when the visitor explicitly turns sound on; no autoplay
+- **Click sound on link options** — clicking nav links, buttons, project
+  links or landmarks plays a click sound from that click; ambient/hover
+  sound only with the header Sound toggle on; never autoplay, toggle off
+  silences everything
 - **Reduced-motion fallbacks** everywhere; final states shown instantly
 - **No scroll-jacking** — the page always scrolls 100% to the footer
 
@@ -178,14 +225,15 @@ Real, hand-built motion — CSS, canvas and vanilla JavaScript only:
 | # | Section | What is there |
 |---|---|---|
 | — | Solar-system welcome | Universe intro, planet landmarks, ENTER / Skip |
-| — | Hero | Name, role, intro, stats, big wide reel |
+| — | Library teak frame hero | Hanging-pole What I am / live clock / What I have made, framed name, creative stats, big wide reel |
 | 01 | What I build | Smart tools & web apps · Cyber security, hands-on · Creator & storyteller |
 | 02 | Featured | Wi-Fi Check & Fix and TV Launcher, side by side |
 | 03 | Selected work | All 13 projects |
 | 04 | Skills / The toolkit | Development · Cyber security · AI & automation · Creator production |
 | 05 | GitHub | Building in public — public repositories |
 | 06 | Currently in production | Hindi series + group podcast, Wi-Fi Fix production level |
-| — | Contact / footer | Collaboration CTA, particle "MS", replay intro |
+| 07 | Hobbies | Cricket, Volleyball, Cycling, Helping Parents — sticker-box photo cards |
+| 08 | Contact / footer | Collaboration CTA, particle "MS", replay intro |
 
 ---
 
@@ -198,7 +246,7 @@ Real, hand-built motion — CSS, canvas and vanilla JavaScript only:
 | 3 | J.A.R.V.I.S. by MS | AI assistant web app |
 | 4 | NexaMind — Free AI Platform | Free AI platform |
 | 5 | LARA AI Platform | AI platform |
-| 6 | OM Guest House — Sirsi | Guest house website |
+| 6 | OM Guest House — Sirsi | Guest house website — live: https://omguesthouse-sirsi.netlify.app/ |
 | 7 | Hindi Horror · History · Movie | Weekly Hindi narrated YouTube series |
 | 8 | Weekly Hinglish Group Podcast | Group podcast, fresh fictional guests weekly |
 | 9 | 3D Animated Podcasters | 3D group podcast video with lip-sync |
@@ -251,10 +299,10 @@ gracefully offline.)
 
 1. Open https://github.com/MayurSamak/Profile-Portfolio → **Add file →
    Upload files**.
-2. Drag `index.html` (and `README.md` / `LICENSE` when changed) to the
+2. Drag `index.html`, `README.md`, `LICENSE` and the `docs` folder to the
    repository root — uploads replace files with the same name.
 3. Commit to `main` with a clear message, for example
-   `Portfolio update — solar-system welcome, section themes`.
+   `Portfolio update — library teak frame, live clock, hobbies`.
 4. Wait 1–2 minutes for GitHub Pages, then hard-refresh
    https://mayursamak.github.io/Profile-Portfolio/ (**Ctrl+Shift+R**).
 
@@ -269,7 +317,8 @@ gracefully offline.)
 - Full keyboard path into and through the page; landmarks are real links
 - `prefers-reduced-motion` respected — reveals, scrubs and particles
   settle to their final state instantly
-- Sound is **off by default** and only starts on explicit user action
+- Sound never autoplays — click sound plays on link-option clicks;
+  ambient sound only via the Sound toggle, off silences everything
 - No scroll-jacking; native scrolling works 100% to the footer
 - Readable contrast maintained in every section theme
 - Responsive layout verified on desktop and mobile widths
@@ -294,7 +343,7 @@ solar system Sun to Neptune, project landmarks, ENTER PORTFOLIO + Skip intro.
 
 ![Hero section](docs/02-hero.jpg)
 
-**Hero** — white section, Mayur Samak intro, stats and reel entry.
+**Library teak frame hero** — hanging-pole What I am / live clock / What I have made, framed MAYUR SAMAK with surrounding white interior light, creative stats.
 
 ![TV Launcher featured](docs/03-tv-launcher-featured.jpg)
 
@@ -306,7 +355,11 @@ solar system Sun to Neptune, project landmarks, ENTER PORTFOLIO + Skip intro.
 
 ![Projects section](docs/05-projects.jpg)
 
-**Projects** — 13 real builds in Selected Work.
+**Projects** — 13 real builds in dark-plum Selected Work, overlay colours glowing.
+
+![Hobbies section](docs/06-hobbies.jpg)
+
+**Hobbies** — Cricket, Volleyball, Cycling, Helping Parents sticker-box photo cards.
 
 ---
 
