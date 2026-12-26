@@ -72,6 +72,8 @@ statistics, no fake numbers.
 
 ## Solar-system welcome
 
+![Solar-system welcome start page](docs/01-start-solar-system.jpg)
+
 The site opens on a fullscreen black universe — layered twinkling stars,
 nebula, milky way, shooting stars, a comet and floating rocks — with the
 full solar system laid out horizontally across the screen:
@@ -102,6 +104,8 @@ any time from the footer.
 
 ## Library teak frame hero
 
+![Library teak frame hero](docs/02-hero.jpg)
+
 After the solar-system welcome, the first section is a realistic library
 wall. **MAYUR SAMAK** hangs inside a thick dark-brown teak frame with
 photographic wood grain, brass fillet, picture wire on a brass nail and a
@@ -126,6 +130,8 @@ The showreel below sits in a matching wooden frame — big, wide and neat.
   wall width on a teak plaque
 
 ## Hobbies
+
+![Hobbies section](docs/06-hobbies.jpg)
 
 A warm-apricot sticker-box section before Contact with MAYUR's four exact
 hobbies as photo cards — washi tape, icon sticker badge, number pill,
@@ -170,6 +176,8 @@ Peach → Charcoal**
 
 ### TV Launcher with Jarvis
 
+![TV Launcher featured](docs/03-tv-launcher-featured.jpg)
+
 Android TV home screen with a Jarvis voice assistant, 8K wallpaper
 carousel, transparent-glass live panels with real data, and 25 themes.
 Install the Release APK, set it as default once, drive everything with the
@@ -182,6 +190,8 @@ Presented in a TV frame with screenshot crossfade, glass-cube presentation,
 leader-line labels and a car-style uncover reveal.
 
 ### Wi-Fi Check & Fix + Auto-Fix Agent
+
+![Wi-Fi Check and Fix featured](docs/04-wifi-featured.jpg)
 
 Network diagnostics platform with its own local auto-fix agent — speed
 test, diagnose, walk test, dashboard, live monitor and smart report in the
@@ -238,6 +248,8 @@ Real, hand-built motion — CSS, canvas and vanilla JavaScript only:
 ---
 
 ## Projects
+
+![Projects section](docs/05-projects.jpg)
 
 | # | Project | What it is |
 |---|---|---|
